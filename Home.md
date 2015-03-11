@@ -1,6 +1,8 @@
     
 Events v1.3   8 July, 2005
+
 Usage:
+
    Events sensorURL -u user/passwd [-o open params] [-g get params] [-v]
     -u sensor username and password, separated by the / char
     -o The URI parameters included in the Open Subscription request.
