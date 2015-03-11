@@ -1,4 +1,4 @@
-
+    
 Events v1.3   8 July, 2005
 Usage:
    Events sensorURL -u user/passwd [-o open params] [-g get params] [-v]
@@ -24,3 +24,4 @@ Example: get error events starting at the current time from a 5.0 sensor
 Example: get all events from a 4.x sensor
    java Events https://192.168.1.2/cgi-bin/event-server -u cisco/password
    -o startTime=0 -g timeout=10
+    
